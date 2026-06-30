@@ -1,5 +1,4 @@
-﻿Console.WriteLine("Hello, World!");
-using System;
+﻿using System;
 
 public static class Program
 {
